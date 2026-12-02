@@ -39,18 +39,18 @@ The site uses plain HTML, CSS and JavaScript and does not require a build framew
 
 **One-time repository setup:** open [Settings → Pages](https://github.com/JamSpot/too-many-bones-solo-academy/settings/pages) and set **Build and deployment → Source** to **GitHub Actions** if this has not already been done. Then check the [Actions runs](https://github.com/JamSpot/too-many-bones-solo-academy/actions) and confirm the build and deploy jobs both pass before treating the website as live.
 
-## Current status — 1 December 2026
+## Current status — 2 December 2026
 
 - The nine-page site has a responsive light theme and shared navigation; the validator checks that every page links to all nine pages.
 - The First Game page now includes the current CTG base-game whole-box component totals, with explicit safeguards that box totals are not per-adventure setup quantities and do not establish Encounter or Trove Loot deck counts.
 - The Rules reference now includes five additional General Questions clarifications checked on 29 November 2026: interleaved Resolve the Roll options, the six-Bone Innate +1, out-of-turn Bones, Buff HP cleanup and Revive targeting.
 - Both official special-Encounter walkthroughs are documented. Battle Drills now contains fifteen practical exercises; Drills 12–13 cover interleaved roll resolution and the six-Bone Innate +1, Drill 14 covers Ghillie pet activation and upkeep timing, and Drill 15 covers Tink's Bot deployment, single-Bot limit and KO state.
 - The Tyrants page records the six rulings currently listed in CTG's official Tyrants FAQ category, including Rol's movement clarification.
-- The Research register records the current official FAQ index recheck on 1 December 2026 and links every new clarification directly to CTG.
+- On 2 December 2026, the Research register was expanded with a 12-entry cross-reference covering every article currently listed across both pages of CTG's official General Questions category; each entry links to the publisher source and the relevant Academy section.
 - Added four official Gearloc FAQ clarifications: Tink can have only one Bot on the Mat; a Bot can Auto-Attack on its deployment turn if its target was declared with Tink's; a deployed Bot remains when Tink is KO'd but cannot be operated by another Gearloc; and Patches cannot heal Bots or other Allies.
 - Added CTG’s Ghillie pet timing clarification: pets take their turns before Ghillie’s; upkeep Dex is spent at the start of Ghillie’s turn, and a pet still gets its turn before removal if upkeep is not paid.
 - Party-size, Buff HP, Baddie skills, battle timing and special-Encounter notes remain linked to the publisher's own FAQ articles.
-- The First Game page explicitly withdraws the earlier unverified Drellen deck recipe. Do not use the old 8-General-card / numbered-Special-Encounter sequence.
-- The exact official Drellen setup and numbered Encounter-card sequence remain unresolved. They will not be published until checked against the current official base-game rulebook and Tyrant instructions.
+- The First Game page explicitly withdraws the earlier unverified 8-General-card / numbered-Special-Encounter recipe. Do not use it.
+- The earlier label “Drellen” has not been located in the official CTG materials checked so far and is treated as unverified, not as a confirmed Tyrant name. The exact first-adventure setup and numbered Encounter-card sequence remain unpublished until the selected Tyrant, current base-game rulebook and Tyrant instructions can all be checked together.
 - The validator checks all nine HTML pages, required assets, every page's complete navigation, local links and in-page anchors. Run `python3 scripts/validate_site.py` before publishing.
 - GitHub Pages deployment must be checked in Actions after each repository update; do not treat a successful file write or local validation as proof of deployment.

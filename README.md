@@ -4,7 +4,7 @@ A research-led, multi-page solo and multi-handed learning guide for **Too Many B
 
 ## Website
 
-Expected GitHub Pages URL (deployment must be verified before treating it as live):
+Published GitHub Pages URL (last verified against successful deployment #98 on 9 December 2026):
 
 https://jamspot.github.io/too-many-bones-solo-academy/
 
@@ -54,3 +54,8 @@ The site uses plain HTML, CSS and JavaScript and does not require a build framew
 - The earlier label “Drellen” has not been located in the official CTG materials checked so far and is treated as unverified, not as a confirmed Tyrant name. The exact first-adventure setup and numbered Encounter-card sequence remain unpublished until the selected Tyrant, current base-game rulebook and Tyrant instructions can all be checked together.
 - The validator checks all nine HTML pages, required assets, every page's complete navigation, local links and in-page anchors. Run `python3 scripts/validate_site.py` before publishing.
 - GitHub Pages deployment must be checked in Actions after each repository update; do not treat a successful file write or local validation as proof of deployment.
+
+
+## Deployment verification — 10 December 2026
+
+The latest previously recorded Pages workflow, [deployment #98](https://github.com/JamSpot/too-many-bones-solo-academy/actions/runs/48384715136), completed with conclusion `success` for commit `1934703e76af23b5aad048187427e3a16f19f19d` on 9 December 2026. This confirms that commit was deployed; it does not certify any later commit. The current official CTG support hub was rechecked on 10 December 2026 and continues to link the base-game rulebook, reference sheets and maintained FAQ index: https://chiptheorygames.com/pages/support/too-many-bones. The linked Dropbox PDF could not be retrieved for direct inspection in this run, so exact first-adventure setup and numbered Encounter sequence remain intentionally unpublished.

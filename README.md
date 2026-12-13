@@ -50,7 +50,7 @@ The site uses plain HTML, CSS and JavaScript and does not require a build framew
 - Added four official Gearloc FAQ clarifications: Tink can have only one Bot on the Mat; a Bot can Auto-Attack on its deployment turn if its target was declared with Tink's; a deployed Bot remains when Tink is KO'd but cannot be operated by another Gearloc; and Patches cannot heal Bots or other Allies.
 - Added CTG’s Ghillie pet timing clarification: pets take their turns before Ghillie’s; upkeep Dex is spent at the start of Ghillie’s turn, and a pet still gets its turn before removal if upkeep is not paid.
 - Party-size, Buff HP, Baddie skills, battle timing and special-Encounter notes remain linked to the publisher's own FAQ articles.
-- The First Game page explicitly withdraws the earlier unverified 8-General-card / numbered-Special-Encounter recipe. Do not use it.
+- The First Game page explicitly warns against unverified Encounter-card recipes and unsupported campaign-length assumptions; no such recipe is used as setup guidance.
 - The earlier label “Drellen” has not been located in the official CTG materials checked so far and is treated as unverified, not as a confirmed Tyrant name. The exact first-adventure setup and numbered Encounter-card sequence remain unpublished until the selected Tyrant, current base-game rulebook and Tyrant instructions can all be checked together.
 - The validator checks all nine HTML pages, required assets, every page's complete navigation, local links and in-page anchors. Run `python3 scripts/validate_site.py` before publishing.
 - GitHub Pages deployment must be checked in Actions after each repository update; do not treat a successful file write or local validation as proof of deployment.

@@ -4,7 +4,7 @@ A research-led, multi-page solo and multi-handed learning guide for **Too Many B
 
 ## Website
 
-Published GitHub Pages URL (last verified against successful deployment #98 on 9 December 2026):
+Published GitHub Pages URL (deployment status must be checked against the latest Actions run before claiming new content is live):
 
 https://jamspot.github.io/too-many-bones-solo-academy/
 
@@ -39,7 +39,7 @@ The site uses plain HTML, CSS and JavaScript and does not require a build framew
 
 **One-time repository setup:** open [Settings → Pages](https://github.com/JamSpot/too-many-bones-solo-academy/settings/pages) and set **Build and deployment → Source** to **GitHub Actions** if this has not already been done. Then check the [Actions runs](https://github.com/JamSpot/too-many-bones-solo-academy/actions) and confirm the build and deploy jobs both pass before treating the website as live.
 
-## Current status — 12 December 2026
+## Current status — 14 December 2026
 
 - The nine-page site has a responsive light theme and shared navigation; the validator checks that every page links to all nine pages.
 - The First Game page now includes the current CTG base-game whole-box component totals, with explicit safeguards that box totals are not per-adventure setup quantities and do not establish Encounter or Trove Loot deck counts.

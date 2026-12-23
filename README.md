@@ -39,7 +39,7 @@ The site uses plain HTML, CSS and JavaScript and does not require a build framew
 
 **One-time repository setup:** open [Settings → Pages](https://github.com/JamSpot/too-many-bones-solo-academy/settings/pages) and set **Build and deployment → Source** to **GitHub Actions** if this has not already been done. Then check the [Actions runs](https://github.com/JamSpot/too-many-bones-solo-academy/actions) and confirm the build and deploy jobs both pass before treating the website as live.
 
-## Current status — 14 December 2026
+## Current status — 23 December 2026
 
 - The nine-page site has a responsive light theme and shared navigation; the validator checks that every page links to all nine pages.
 - The First Game page now includes the current CTG base-game whole-box component totals, with explicit safeguards that box totals are not per-adventure setup quantities and do not establish Encounter or Trove Loot deck counts.
@@ -58,4 +58,4 @@ The site uses plain HTML, CSS and JavaScript and does not require a build framew
 
 ## Deployment verification — 10 December 2026
 
-The latest previously recorded Pages workflow, [deployment #98](https://github.com/JamSpot/too-many-bones-solo-academy/actions/runs/48384715136), completed with conclusion `success` for commit `1934703e76af23b5aad048187427e3a16f19f19d` on 9 December 2026. This confirms that commit was deployed; it does not certify any later commit. The current official CTG support hub was rechecked on 12 December 2026 and continues to link the base-game rulebook, reference sheets and maintained FAQ index: https://chiptheorygames.com/pages/support/too-many-bones. The linked Dropbox PDF could not be retrieved for direct inspection in this run, so exact first-adventure setup and numbered Encounter sequence remain intentionally unpublished.
+The deployment history must be checked in GitHub Actions after each repository update; older successful runs do not certify later commits. The current official CTG support hub was rechecked on 12 December 2026 and continues to link the base-game rulebook, reference sheets and maintained FAQ index: https://chiptheorygames.com/pages/support/too-many-bones. The linked Dropbox PDF could not be retrieved for direct inspection in this run, so exact first-adventure setup and numbered Encounter sequence remain intentionally unpublished.

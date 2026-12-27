@@ -19,6 +19,7 @@ https://jamspot.github.io/too-many-bones-solo-academy/
 - `solo-strategy.html` — solo strategy and experiment plan
 - `research.html` — official-source register, verified rulings and progress
 - `battle-drills.html` — twenty-two practical exercises based on official CTG FAQ clarifications
+- `battle-end.html` — official-source battle-results decision procedure
 - `assets/style.css` — responsive light theme
 - `assets/site.js` — accessible mobile navigation
 - `scripts/validate_site.py` — dependency-free local-link, navigation and required-asset checks
@@ -39,9 +40,9 @@ The site uses plain HTML, CSS and JavaScript and does not require a build framew
 
 **One-time repository setup:** open [Settings → Pages](https://github.com/JamSpot/too-many-bones-solo-academy/settings/pages) and set **Build and deployment → Source** to **GitHub Actions** if this has not already been done. Then check the [Actions runs](https://github.com/JamSpot/too-many-bones-solo-academy/actions) and confirm the build and deploy jobs both pass before treating the website as live.
 
-## Current status — 23 December 2026
+## Current status — 27 December 2026
 
-- The nine-page site has a responsive light theme and shared navigation; the validator checks that every page links to all nine pages.
+- The ten-page site has a responsive light theme and shared navigation; the validator checks every page, required assets, navigation, local links and anchors. `battle-end.html` is now explicitly included in the required-page list.
 - The First Game page now includes the current CTG base-game whole-box component totals, with explicit safeguards that box totals are not per-adventure setup quantities and do not establish Encounter or Trove Loot deck counts.
 - The Rules reference now includes five additional General Questions clarifications checked on 29 November 2026: interleaved Resolve the Roll options, the six-Bone Innate +1, out-of-turn Bones, Buff HP cleanup and Revive targeting.
 - Both official special-Encounter walkthroughs are documented. Battle Drills now contains twenty-two practical exercises; Drills 12–13 cover interleaved roll resolution and the six-Bone Innate +1, Drill 14 covers Ghillie pet activation and upkeep timing, and Drill 15 covers Tink's Bot deployment, single-Bot limit and KO state; Drill 16 covers Trover's repeatable Active Skills and Heatup destinations; Drill 17 covers official Signal queue-addition timing; Drill 18 teaches the official Gearlocs Need Food Badly critter-stack procedure and alternating multi-Gearloc activations; Drill 19 covers unit movement blockers and occupied spaces.
@@ -52,10 +53,15 @@ The site uses plain HTML, CSS and JavaScript and does not require a build framew
 - Party-size, Buff HP, Baddie skills, battle timing and special-Encounter notes remain linked to the publisher's own FAQ articles.
 - The First Game page explicitly warns against unverified Encounter-card recipes and unsupported campaign-length assumptions; no such recipe is used as setup guidance.
 - The earlier label “Drellen” has not been located in the official CTG materials checked so far and is treated as unverified, not as a confirmed Tyrant name. The exact first-adventure setup and numbered Encounter-card sequence remain unpublished until the selected Tyrant, current base-game rulebook and Tyrant instructions can all be checked together.
-- The validator checks all nine HTML pages, required assets, every page's complete navigation, local links and in-page anchors. Run `python3 scripts/validate_site.py` before publishing.
+- The validator checks all ten HTML pages (including `battle-end.html`), required assets, every page's complete navigation, local links and in-page anchors. Run `python3 scripts/validate_site.py` before publishing.
 - GitHub Pages deployment must be checked in Actions after each repository update; do not treat a successful file write or local validation as proof of deployment.
 
 
 ## Deployment verification — 10 December 2026
 
 The deployment history must be checked in GitHub Actions after each repository update; older successful runs do not certify later commits. The current official CTG support hub was rechecked on 12 December 2026 and continues to link the base-game rulebook, reference sheets and maintained FAQ index: https://chiptheorygames.com/pages/support/too-many-bones. The linked Dropbox PDF could not be retrieved for direct inspection in this run, so exact first-adventure setup and numbered Encounter sequence remain intentionally unpublished.
+
+
+## Official-source audit — 27 December 2026
+
+The live CTG support hub and official FAQ index were rechecked on 27 December 2026. The hub currently links the base-game, Undertow, Unbreakable and Splice & Dice rulebooks, the Baddie Skills reference, GARG and Gearloc reference sheets. The FAQ index currently lists Battle (7), Baddie Skills and Encounter Terms (13), Tyrants (6), Specific Encounters (2), Loot (3), 40 Days in Daelore (1), Age of Tyranny (1), Rage of Tyranny (1), General Questions (12), plus Gearloc-specific categories. The FAQ index audit is not a claim that every individual ruling has been re-read. Exact first-adventure setup and numbered Encounter sequence remain withheld until the current base-game rulebook and selected Tyrant instructions are directly inspected together.

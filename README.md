@@ -18,7 +18,7 @@ https://jamspot.github.io/too-many-bones-solo-academy/
 - `expansions.html` — collection register
 - `solo-strategy.html` — solo strategy and experiment plan
 - `research.html` — official-source register, verified rulings and progress
-- `battle-drills.html` — twenty-two practical exercises based on official CTG FAQ clarifications
+- `battle-drills.html` — twenty-three practical exercises based on official CTG FAQ clarifications
 - `battle-end.html` — official-source battle-results decision procedure
 - `assets/style.css` — responsive light theme
 - `assets/site.js` — accessible mobile navigation
@@ -65,3 +65,8 @@ The deployment history must be checked in GitHub Actions after each repository u
 ## Official-source audit — 27 December 2026
 
 The live CTG support hub and official FAQ index were rechecked on 27 December 2026. The hub currently links the base-game, Undertow, Unbreakable and Splice & Dice rulebooks, the Baddie Skills reference, GARG and Gearloc reference sheets. The FAQ index currently lists Battle (7), Baddie Skills and Encounter Terms (13), Tyrants (6), Specific Encounters (2), Loot (3), 40 Days in Daelore (1), Age of Tyranny (1), Rage of Tyranny (1), General Questions (12), plus Gearloc-specific categories. The FAQ index audit is not a claim that every individual ruling has been re-read. Exact first-adventure setup and numbered Encounter sequence remain withheld until the current base-game rulebook and selected Tyrant instructions are directly inspected together.
+
+
+## Official-source audit — 29 December 2026
+
+Rechecked the live Chip Theory Games Too Many Bones support hub and FAQ index. The publisher index still lists 13 Baddie Skills and Encounter Terms clarifications, including the Signal 2/3 ruling. Added Battle Drill 23: Signal's numeral is the number of Rounds for which one Baddie is added per Round, not the number added at once. Source: https://support.chiptheorygames.com/support/solutions/articles/33000210165-q-how-many-baddies-do-i-add-to-the-battle-queue-each-round-if-a-baddie-has-signal-2-3-etc-. This is a focused FAQ lesson, not a full base-game setup verification.
